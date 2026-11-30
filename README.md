@@ -16,7 +16,9 @@ k_vol 3.8, anchor offset -79, TP +248, SL 145 (stored positive, exit on gain <= 
 
 ## Grade (local, driver process)
 
-- Net PnL: TBD
-- Trades: TBD
-- Max drawdown: TBD
-- Rejected: TBD
+- Net PnL: +$7.452975
+- Trades: 4 (win rate 100%)
+- Max drawdown: 0.49%
+- Rejected: 0
+- Fees: $0.418266 (at 2x fees net PnL +$7.031867)
+- action_log_sha256: 3fa876725d92330b3c92a3375739deffab83481c3619c205b8ac3c6b11a3e885
